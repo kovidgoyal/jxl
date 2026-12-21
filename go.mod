@@ -1,3 +1,3 @@
-module github.com/gen2brain/jxl
+module github.com/kovidgoyal/jxl
 
 go 1.24
